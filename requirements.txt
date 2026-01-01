@@ -1,0 +1,9 @@
+streamlit
+flask
+pymongo[srv]
+numpy
+pandas
+scikit-learn
+requests
+werkzeug
+openpyxl
